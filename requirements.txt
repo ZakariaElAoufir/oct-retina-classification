@@ -1,0 +1,7 @@
+# Tested with Python 3.10, TensorFlow 2.20 (Keras 3), Streamlit 1.52, NumPy 1.26 and Pillow 12.
+# app.py uses st.image(width="stretch"), from recent Streamlit versions.
+# best_model.keras is in the Keras 3 format: TensorFlow 2.16 or newer is needed to load it.
+tensorflow>=2.16
+streamlit>=1.50
+numpy
+pillow

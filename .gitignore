@@ -1,0 +1,28 @@
+# Kaggle API token: never commit it
+kaggle.json
+.kaggle/
+
+# Dataset (about 6.7 GB, downloaded by the notebook)
+OCT_dataset/
+Dataset - train+val+test/
+
+# Intermediate checkpoint written during training (best_model.keras is the model kept)
+best_model.h5
+
+# Python and notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Secrets and local settings
+.env
+.streamlit/secrets.toml
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
